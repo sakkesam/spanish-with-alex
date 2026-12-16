@@ -1,0 +1,93 @@
+:root {
+    /* Colors: Semantic Surface & Ink Roles */
+    --bg-canvas: #faf9f6;
+    --bg-surface: #ffffff;
+    --bg-subtle: #f1efe9;
+    --bg-invert: #141413;
+    --bg-invert-surface: #1e1e1c;
+
+    --text-primary: #141413;
+    --text-muted: #5c5b57;
+    --text-invert: #faf9f6;
+    --text-invert-muted: #b8b5ad;
+
+    --border-subtle: #e2dfd7;
+    --border-strong: #141413;
+    --border-invert-subtle: #2e2d2a;
+    --border-invert-strong: #faf9f6;
+
+    /* Colors: Brand Accent & Interactive States */
+    --accent-primary: #1f4e43;
+    --accent-hover: #173b32;
+    --accent-ink: #ffffff;
+    --accent-invert: #7dd3ba;
+    --accent-invert-hover: #9ce3ce;
+    --accent-invert-ink: #141413;
+    --focus-ring: #1f4e43;
+
+    /* Colors: Feedback States (Forms & Alerts) */
+    --color-error: #b42318;
+    --color-error-bg: #fef3f2;
+    --color-success: #067647;
+    --color-success-bg: #ecfdf3;
+
+    /* Typography */
+    --font-display: system-ui, -apple-system, sans-serif;
+    --font-body: system-ui, -apple-system, sans-serif;
+
+    --text-xs: 0.75rem;
+    --text-sm: 0.875rem;
+    --text-base: 1rem;
+    --text-lg: 1.1875rem;
+    --text-xl: clamp(1.375rem, 2.2vw, 1.875rem);
+    --text-2xl: clamp(1.875rem, 3.5vw, 2.75rem);
+    --text-3xl: clamp(2.375rem, 5vw, 4rem);
+
+    --leading-tight: 1.1;
+    --leading-snug: 1.3;
+    --leading-normal: 1.6;
+    --measure: 65ch;
+    /* Ideal line width for readable body copy */
+
+    /* Spacing & Layout */
+    --space-1: 0.25rem;
+    /* 4px */
+    --space-2: 0.5rem;
+    /* 8px */
+    --space-3: 0.75rem;
+    /* 12px */
+    --space-4: 1rem;
+    /* 16px */
+    --space-5: 1.25rem;
+    /* 20px */
+    --space-6: 1.5rem;
+    /* 24px */
+    --space-8: 2rem;
+    /* 32px */
+    --space-10: 2.5rem;
+    /* 40px */
+    --space-12: 3rem;
+    /* 48px */
+    --space-16: 4rem;
+    /* 64px */
+    --space-section: clamp(4.5rem, 8vw, 7.5rem);
+
+    --container-max: 1200px;
+    --container-pad: clamp(1.25rem, 4vw, 2.5rem);
+    --header-height: 4.5rem;
+
+    /* Surfaces & Borders */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-pill: 999px;
+    --border-hairline: 1px solid var(--border-subtle);
+
+    /* Motion & Layering */
+    --duration-fast: 150ms;
+    --duration-base: 260ms;
+    --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+    --z-header: 100;
+    --z-overlay: 200;
+    --z-modal: 300;
+}

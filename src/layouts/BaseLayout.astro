@@ -1,0 +1,69 @@
+---
+// Import tokens FIRST so reset and global styles always resolve variables cleanly
+import "../styles/tokens.css";
+import "../styles/reset.css";
+import "../styles/global.css";
+
+// Tip: Import self-hosted @fontsource packages here after /design-grill
+// import "@fontsource/instrument-serif";
+// import "@fontsource/inter/400.css";
+
+interface Props {
+    title: string;
+    description: string;
+    ogImage?: string;
+    ogImageAlt?: string;
+    canonical?: string;
+}
+
+const {
+    title,
+    description,
+    ogImage,
+    ogImageAlt,
+    canonical,
+} = Astro.props;
+
+const baseUrl = Astro.site ?? Astro.url;
+const canonicalUrl = canonical ?? new URL(Astro.url.pathname, baseUrl).href;
+const ogImageUrl = ogImage ? new URL(ogImage, baseUrl).href : undefined;
+---
+
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>{title}</title>
+        <meta name="description" content={description} />
+        <link rel="canonical" href={canonicalUrl} />
+
+        <!-- Favicons (add apple-touch-icon.png in public/ before launch) -->
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <link rel="icon" href="/favicon.ico" />
+
+        <!-- OpenGraph / Social Preview -->
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content={canonicalUrl} />
+        <meta property="og:title" content={title} />
+        <meta property="og:description" content={description} />
+        {ogImageUrl && <meta property="og:image" content={ogImageUrl} />}
+        {ogImageUrl && ogImageAlt && (
+            <meta property="og:image:alt" content={ogImageAlt} />
+        )}
+        <meta
+            name="twitter:card"
+            content={ogImageUrl ? "summary_large_image" : "summary"}
+        />
+    </head>
+    <body>
+        <a href="#main-content" class="skip-link">
+            Skip to main content
+        </a>
+        <!-- Wire <Header /> here during /build (shell) -->
+        <main id="main-content">
+            <slot />
+        </main>
+        <!-- Wire <Footer /> here during /build (shell) -->
+    </body>
+</html>

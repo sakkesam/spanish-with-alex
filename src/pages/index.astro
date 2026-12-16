@@ -1,0 +1,48 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+    title="Astro Client Starter"
+    description="Starter template configured with design tokens, surface themes, and an Astro build workflow."
+>
+    <section class="starter-band">
+        <div class="container prose">
+            <h1>Astro Client Starter</h1>
+            <p>
+                Tokens, reset, and surface theming are active. Run
+                <code>/design-grill</code> to lock the client visual direction,
+                then <code>/build</code> for the site shell.
+            </p>
+        </div>
+    </section>
+
+    <section class="starter-band" data-surface="invert">
+        <div class="container prose">
+            <h2>Surface Check</h2>
+            <p>
+                Inverted surfaces adapt automatically via semantic CSS custom
+                properties.
+            </p>
+        </div>
+    </section>
+</BaseLayout>
+
+<style>
+    .starter-band {
+        padding-block: var(--space-section);
+    }
+
+    h1,
+    h2 {
+        margin-bottom: var(--space-4);
+    }
+
+    h1 {
+        font-size: var(--text-3xl);
+    }
+
+    h2 {
+        font-size: var(--text-2xl);
+    }
+</style>

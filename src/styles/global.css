@@ -1,0 +1,79 @@
+body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    font-size: var(--text-base);
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--font-display);
+    line-height: var(--leading-tight);
+}
+
+a {
+    color: inherit;
+    text-underline-offset: 0.2em;
+    transition: color var(--duration-fast) var(--ease-out);
+}
+
+:focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 3px;
+}
+
+/* Prevent sticky headers from covering anchor targets */
+[id] {
+    scroll-margin-top: calc(var(--header-height) + var(--space-4));
+}
+
+.container {
+    width: min(100% - (var(--container-pad) * 2), var(--container-max));
+    margin-inline: auto;
+}
+
+.prose {
+    max-width: var(--measure);
+}
+
+/* Accessible Skip-to-Content Link */
+.skip-link {
+    position: absolute;
+    left: var(--space-4);
+    top: -100%;
+    z-index: var(--z-modal);
+    padding: var(--space-3) var(--space-4);
+    background: var(--bg-invert);
+    color: var(--text-invert);
+    border-radius: var(--radius-sm);
+    text-decoration: none;
+}
+
+.skip-link:focus {
+    top: var(--space-4);
+}
+
+/* Automatic Surface Themes — child UI primitives adapt with zero dark-mode props */
+[data-surface="subtle"] {
+    --bg-canvas: var(--bg-subtle);
+    background-color: var(--bg-subtle);
+}
+
+[data-surface="invert"] {
+    --bg-canvas: var(--bg-invert);
+    --bg-surface: var(--bg-invert-surface);
+    --text-primary: var(--text-invert);
+    --text-muted: var(--text-invert-muted);
+    --border-subtle: var(--border-invert-subtle);
+    --border-strong: var(--border-invert-strong);
+    --border-hairline: 1px solid var(--border-invert-subtle);
+    --accent-primary: var(--accent-invert);
+    --accent-hover: var(--accent-invert-hover);
+    --accent-ink: var(--accent-invert-ink);
+    --focus-ring: var(--text-invert);
+
+    background-color: var(--bg-invert);
+    color: var(--text-primary);
+}

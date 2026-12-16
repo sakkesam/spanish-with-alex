@@ -1,0 +1,11 @@
+{
+  "name": "astro-starter",
+  "displayName": "Astro Starter",
+  "description": "Repo-scoped Astro static site rules, Astro Docs MCP server, and page-building workflow skills.",
+  "version": "1.0.0",
+  "suggestedPrompts": [
+    "Run /design-grill to lock visual direction and tokens",
+    "Run /plan-page to map out the next page's section rhythm",
+    "Run /build to build the shell or next 1-2 sections"
+  ]
+}
