@@ -1,8 +1,14 @@
 body {
+    display: flex;
+    flex-direction: column;
     background-color: var(--bg-canvas);
     color: var(--text-primary);
     font-family: var(--font-body);
     font-size: var(--text-base);
+}
+
+main {
+    flex: 1;
 }
 
 h1,
@@ -77,4 +83,12 @@ a {
 
     background-color: var(--bg-invert);
     color: var(--text-primary);
+}
+
+@supports (animation-timeline: scroll()) {
+    @property --drawer-backdrop {
+        syntax: "<number>";
+        inherits: true;
+        initial-value: 0;
+    }
 }

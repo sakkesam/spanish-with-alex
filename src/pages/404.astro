@@ -1,0 +1,47 @@
+---
+import AbanicoMark from "../components/ui/AbanicoMark.astro";
+import Button from "../components/ui/Button.astro";
+import SectionHeader from "../components/ui/SectionHeader.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+    title="Page Not Found — Spanish with Alex"
+    description="The page you are looking for could not be found. Return to Spanish with Alex or send a lesson enquiry."
+>
+    <section class="not-found">
+        <div class="container not-found-inner">
+            <AbanicoMark size="lg" />
+            <SectionHeader
+                eyebrow="404 · Página no encontrada"
+                title="This page doesn’t exist."
+                lead="The link may have moved or been mistyped. Head back to the main page to see lesson tracks or send Alex a quick message."
+                headingLevel="h1"
+            />
+            <div class="not-found-actions">
+                <Button href="/">Back to home</Button>
+                <Button href="/#enquire" variant="outline">
+                    Send an enquiry
+                </Button>
+            </div>
+        </div>
+    </section>
+</BaseLayout>
+
+<style>
+    .not-found {
+        padding-block: var(--space-section);
+    }
+
+    .not-found-inner {
+        display: grid;
+        justify-items: start;
+        gap: var(--space-6);
+    }
+
+    .not-found-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--space-4);
+    }
+</style>

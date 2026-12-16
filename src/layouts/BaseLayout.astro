@@ -1,5 +1,7 @@
 ---
 // Import tokens FIRST so reset and global styles always resolve variables cleanly
+import Footer from "../components/layout/Footer.astro";
+import Header from "../components/layout/Header.astro";
 import "../styles/tokens.css";
 import "../styles/reset.css";
 import "../styles/global.css";
@@ -68,10 +70,10 @@ const ogImageUrl = ogImage ? new URL(ogImage, baseUrl).href : undefined;
         <a href="#main-content" class="skip-link">
             Skip to main content
         </a>
-        <!-- Wire <Header /> here during /build (shell) -->
+        <Header />
         <main id="main-content">
             <slot />
         </main>
-        <!-- Wire <Footer /> here during /build (shell) -->
+        <Footer />
     </body>
 </html>

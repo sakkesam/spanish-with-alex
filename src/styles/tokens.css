@@ -20,7 +20,7 @@
     --accent-primary: #c8432b;
     --accent-hover: #a73420;
     --accent-ink: #ffffff;
-    --accent-subtle: #fbece8;
+    --accent-subtle: #fbece8; /* Soft terracotta tint for subtle accent highlights */
     --accent-invert: #f28466;
     --accent-invert-hover: #f79d84;
     --accent-invert-ink: #1c1917;

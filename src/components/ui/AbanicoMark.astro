@@ -1,0 +1,65 @@
+---
+interface Props {
+    size?: "sm" | "md" | "lg";
+    decorative?: boolean;
+    label?: string;
+    class?: string;
+}
+
+const {
+    size = "md",
+    decorative = true,
+    label = "Spanish with Alex",
+    class: className,
+} = Astro.props;
+---
+
+<svg
+    class:list={["abanico-mark", `size-${size}`, className]}
+    viewBox="0 0 64 40"
+    fill="none"
+    aria-hidden={decorative ? "true" : undefined}
+    role={decorative ? undefined : "img"}
+    aria-label={decorative ? undefined : label}
+>
+    <path
+        d="M6 34 A28 28 0 0 1 58 34"
+        stroke="currentColor"
+        stroke-width="1.75"
+        stroke-linecap="round"
+    />
+    <path
+        d="M15 34 A19 19 0 0 1 49 34"
+        stroke="currentColor"
+        stroke-width="1.25"
+        stroke-linecap="round"
+    />
+    <path
+        d="M32 34 L8 25 M32 34 L17 14 M32 34 L32 8 M32 34 L47 14 M32 34 L56 25"
+        stroke="currentColor"
+        stroke-width="1.5"
+        stroke-linecap="round"
+    />
+    <circle cx="32" cy="34" r="2.25" fill="currentColor" />
+</svg>
+
+<style>
+    .abanico-mark {
+        display: block;
+        height: auto;
+        flex-shrink: 0;
+        color: var(--accent-primary);
+    }
+
+    .size-sm {
+        width: var(--space-8);
+    }
+
+    .size-md {
+        width: 2.75rem;
+    }
+
+    .size-lg {
+        width: var(--space-16);
+    }
+</style>
